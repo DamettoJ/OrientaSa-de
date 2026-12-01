@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-11-30T08:37:16+00:00",
+  "checked_at": "2026-12-01T02:27:19+00:00",
   "update_state": "ok",
   "description": "Publicações extraídas de fontes públicas oficiais. Não é alerta de emergência, não é vigilância em tempo real, não indica risco local automaticamente.",
   "sources": [
@@ -21,6 +21,22 @@
     }
   ],
   "items": [
+    {
+      "city": "cde",
+      "source": "DGVS — Paraguai",
+      "scope": "Paraguai · Alto Paraná (abrangência nacional)",
+      "title": "Día Mundial del Sida 2026: Salud Pública ofrecerá atención médica, vacunación y testeo en Asunción",
+      "url": "https://dgvs.mspbs.gov.py/dia-mundial-del-sida-2026-salud-publica-ofrecera-atencion-medica-vacunacion-y-testeo-en-asuncion/",
+      "published": "2026-11-30T12:56:57+00:00"
+    },
+    {
+      "city": "cde",
+      "source": "DGVS — Paraguai",
+      "scope": "Paraguai · Alto Paraná (abrangência nacional)",
+      "title": "Tres días que marcaron huellas: la Muestra Nacional de Epidemiología convocó a más de 1.300 participantes",
+      "url": "https://dgvs.mspbs.gov.py/tres-dias-que-marcaron-huellas-la-muestra-nacional-de-epidemiologia-convoco-a-mas-de-1-300-participantes/",
+      "published": "2026-11-30T10:42:51+00:00"
+    },
     {
       "city": "cde",
       "source": "DGVS — Paraguai",
@@ -68,22 +84,6 @@
       "title": "Descenso de hospitalizaciones por cuadros respiratorios en la última semana",
       "url": "https://dgvs.mspbs.gov.py/descenso-de-hospitalizaciones-por-cuadros-respiratorios-en-la-ultima-semana/",
       "published": "2026-11-20T17:45:47+00:00"
-    },
-    {
-      "city": "cde",
-      "source": "DGVS — Paraguai",
-      "scope": "Paraguai · Alto Paraná (abrangência nacional)",
-      "title": "Dengue: se registra repunte de notificaciones sin casos confirmados",
-      "url": "https://dgvs.mspbs.gov.py/dengue-se-registra-repunte-de-notificaciones-sin-casos-confirmados/",
-      "published": "2026-11-20T14:40:03+00:00"
-    },
-    {
-      "city": "cde",
-      "source": "DGVS — Paraguai",
-      "scope": "Paraguai · Alto Paraná (abrangência nacional)",
-      "title": "Vigilancia activa de Mpox: suman 9 los casos confirmados",
-      "url": "https://dgvs.mspbs.gov.py/vigilancia-activa-de-mpox-suman-9-los-casos-confirmados/",
-      "published": "2026-11-19T17:52:34+00:00"
     }
   ]
 }
