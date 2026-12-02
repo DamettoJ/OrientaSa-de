@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-01T02:27:19+00:00",
+  "checked_at": "2026-12-02T02:54:34+00:00",
   "update_state": "ok",
   "description": "Publicações extraídas de fontes públicas oficiais. Não é alerta de emergência, não é vigilância em tempo real, não indica risco local automaticamente.",
   "sources": [
     {
       "source": "dgvs",
       "status": "checked",
-      "count": 6
+      "count": 5
     },
     {
       "source": "misiones",
@@ -17,10 +17,26 @@
     {
       "source": "parana",
       "status": "checked",
-      "count": 2
+      "count": 4
     }
   ],
   "items": [
+    {
+      "city": "foz",
+      "source": "Secretaria de Saúde do Paraná",
+      "scope": "Paraná · Foz do Iguaçu (abrangência estadual)",
+      "title": "Saúde reforça importância da vacina contra varicela para crianças e trabalhadores da saúde",
+      "url": "https://www.saude.pr.gov.br/Noticia/Saude-reforca-importancia-da-vacina-contra-varicela-para-criancas-e-trabalhadores-da-saude",
+      "published": "2026-12-01T19:35:56+00:00"
+    },
+    {
+      "city": "foz",
+      "source": "Secretaria de Saúde do Paraná",
+      "scope": "Paraná · Foz do Iguaçu (abrangência estadual)",
+      "title": "Especialistas e gestores debatem planejamento e redução de mortes no trânsito como estratégia de saúde pública",
+      "url": "https://www.saude.pr.gov.br/Noticia/Especialistas-e-gestores-debatem-planejamento-e-reducao-de-mortes-no-transito-como",
+      "published": "2026-12-01T13:42:53+00:00"
+    },
     {
       "city": "cde",
       "source": "DGVS — Paraguai",
@@ -76,14 +92,6 @@
       "title": "Vigilância ativa: Com estratégia do monitoramento de epizootias, Paraná segue livre da febre amarela desde 2019",
       "url": "https://www.saude.pr.gov.br/Noticia/Vigilancia-ativa-Com-estrategia-do-monitoramento-de-epizootias-Parana-segue-livre-da-febre",
       "published": "2026-11-24T15:12:34+00:00"
-    },
-    {
-      "city": "cde",
-      "source": "DGVS — Paraguai",
-      "scope": "Paraguai · Alto Paraná (abrangência nacional)",
-      "title": "Descenso de hospitalizaciones por cuadros respiratorios en la última semana",
-      "url": "https://dgvs.mspbs.gov.py/descenso-de-hospitalizaciones-por-cuadros-respiratorios-en-la-ultima-semana/",
-      "published": "2026-11-20T17:45:47+00:00"
     }
   ]
 }
