@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-02T02:54:34+00:00",
+  "checked_at": "2026-12-03T07:42:00+00:00",
   "update_state": "ok",
   "description": "Publicações extraídas de fontes públicas oficiais. Não é alerta de emergência, não é vigilância em tempo real, não indica risco local automaticamente.",
   "sources": [
@@ -17,7 +17,7 @@
     {
       "source": "parana",
       "status": "checked",
-      "count": 4
+      "count": 3
     }
   ],
   "items": [
@@ -84,14 +84,6 @@
       "title": "Apertura oficial a la XVII Muestra Nacional de Epidemiología",
       "url": "https://dgvs.mspbs.gov.py/apertura-oficial-a-la-xvii-muestra-nacional-de-epidemiologia/",
       "published": "2026-11-26T01:33:29+00:00"
-    },
-    {
-      "city": "foz",
-      "source": "Secretaria de Saúde do Paraná",
-      "scope": "Paraná · Foz do Iguaçu (abrangência estadual)",
-      "title": "Vigilância ativa: Com estratégia do monitoramento de epizootias, Paraná segue livre da febre amarela desde 2019",
-      "url": "https://www.saude.pr.gov.br/Noticia/Vigilancia-ativa-Com-estrategia-do-monitoramento-de-epizootias-Parana-segue-livre-da-febre",
-      "published": "2026-11-24T15:12:34+00:00"
     }
   ]
 }
