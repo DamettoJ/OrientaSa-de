@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-03T07:42:00+00:00",
+  "checked_at": "2026-12-04T08:00:12+00:00",
   "update_state": "ok",
   "description": "Publicações extraídas de fontes públicas oficiais. Não é alerta de emergência, não é vigilância em tempo real, não indica risco local automaticamente.",
   "sources": [
@@ -51,7 +51,7 @@
       "scope": "Paraguai · Alto Paraná (abrangência nacional)",
       "title": "Tres días que marcaron huellas: la Muestra Nacional de Epidemiología convocó a más de 1.300 participantes",
       "url": "https://dgvs.mspbs.gov.py/tres-dias-que-marcaron-huellas-la-muestra-nacional-de-epidemiologia-convoco-a-mas-de-1-300-participantes/",
-      "published": "2026-11-30T10:42:51+00:00"
+      "published": "2026-11-28T10:42:51+00:00"
     },
     {
       "city": "cde",
