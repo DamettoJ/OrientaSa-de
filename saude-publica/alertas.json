@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-04T08:00:12+00:00",
+  "checked_at": "2026-12-04T20:57:11+00:00",
   "update_state": "ok",
   "description": "Publicações extraídas de fontes públicas oficiais. Não é alerta de emergência, não é vigilância em tempo real, não indica risco local automaticamente.",
   "sources": [
@@ -21,6 +21,22 @@
     }
   ],
   "items": [
+    {
+      "city": "cde",
+      "source": "DGVS — Paraguai",
+      "scope": "Paraguai · Alto Paraná (abrangência nacional)",
+      "title": "Circulación de virus respiratorios se mantiene activa",
+      "url": "https://dgvs.mspbs.gov.py/circulacion-de-virus-respiratorios-se-mantiene-activa/",
+      "published": "2026-12-04T13:36:37+00:00"
+    },
+    {
+      "city": "cde",
+      "source": "DGVS — Paraguai",
+      "scope": "Paraguai · Alto Paraná (abrangência nacional)",
+      "title": "Dengue: sin casos, con notificaciones en ascenso",
+      "url": "https://dgvs.mspbs.gov.py/dengue-sin-casos-con-notificaciones-en-ascenso/",
+      "published": "2026-12-04T12:07:09+00:00"
+    },
     {
       "city": "foz",
       "source": "Secretaria de Saúde do Paraná",
@@ -68,22 +84,6 @@
       "title": "Com 100% de cobertura vacinal contra a gripe, Paraná consolida modelo de proteção materna e infantil",
       "url": "https://www.saude.pr.gov.br/Noticia/Com-100-de-cobertura-vacinal-contra-gripe-Parana-consolida-modelo-de-protecao-materna-e",
       "published": "2026-11-27T14:07:30+00:00"
-    },
-    {
-      "city": "cde",
-      "source": "DGVS — Paraguai",
-      "scope": "Paraguai · Alto Paraná (abrangência nacional)",
-      "title": "Siguen subiendo las notificaciones de sospecha de dengue, pero sin casos confirmados hasta el momento",
-      "url": "https://dgvs.mspbs.gov.py/siguen-subiendo-las-notificaciones-de-sospecha-de-dengue-pero-sin-casos-confirmados-hasta-el-momento/",
-      "published": "2026-11-27T11:21:27+00:00"
-    },
-    {
-      "city": "cde",
-      "source": "DGVS — Paraguai",
-      "scope": "Paraguai · Alto Paraná (abrangência nacional)",
-      "title": "Apertura oficial a la XVII Muestra Nacional de Epidemiología",
-      "url": "https://dgvs.mspbs.gov.py/apertura-oficial-a-la-xvii-muestra-nacional-de-epidemiologia/",
-      "published": "2026-11-26T01:33:29+00:00"
     }
   ]
 }
