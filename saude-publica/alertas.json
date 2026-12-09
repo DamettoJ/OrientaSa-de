@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-08T18:41:48+00:00",
+  "checked_at": "2026-12-09T11:37:48+00:00",
   "update_state": "ok",
   "description": "Publicações extraídas de fontes públicas oficiais. Não é alerta de emergência, não é vigilância em tempo real, não indica risco local automaticamente.",
   "sources": [
@@ -22,6 +22,14 @@
   ],
   "items": [
     {
+      "city": "foz",
+      "source": "Secretaria de Saúde do Paraná",
+      "scope": "Paraná · Foz do Iguaçu (abrangência estadual)",
+      "title": "Vacina em gestantes derruba em 53% internamentos de bebês por síndrome respiratória aguda no Paraná",
+      "url": "https://www.saude.pr.gov.br/Noticia/Vacina-em-gestantes-derruba-em-53-internamentos-de-bebes-por-sindrome-respiratoria-aguda-no",
+      "published": "2026-12-08T20:13:35+00:00"
+    },
+    {
       "city": "cde",
       "source": "DGVS — Paraguai",
       "scope": "Paraguai · Alto Paraná (abrangência nacional)",
@@ -36,14 +44,6 @@
       "title": "Dengue: sin casos, con notificaciones en ascenso",
       "url": "https://dgvs.mspbs.gov.py/dengue-sin-casos-con-notificaciones-en-ascenso/",
       "published": "2026-12-04T12:07:09+00:00"
-    },
-    {
-      "city": "foz",
-      "source": "Secretaria de Saúde do Paraná",
-      "scope": "Paraná · Foz do Iguaçu (abrangência estadual)",
-      "title": "Saúde reforça importância da vacina contra varicela para crianças e trabalhadores da saúde",
-      "url": "https://www.saude.pr.gov.br/Noticia/Saude-reforca-importancia-da-vacina-contra-varicela-para-criancas-e-trabalhadores-da-saude",
-      "published": "2026-12-01T19:35:56+00:00"
     },
     {
       "city": "cde",
