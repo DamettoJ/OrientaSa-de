@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-09T11:37:48+00:00",
+  "checked_at": "2026-12-10T03:16:22+00:00",
   "update_state": "ok",
   "description": "Publicações extraídas de fontes públicas oficiais. Não é alerta de emergência, não é vigilância em tempo real, não indica risco local automaticamente.",
   "sources": [
     {
       "source": "dgvs",
       "status": "checked",
-      "count": 5
+      "count": 6
     },
     {
       "source": "misiones",
@@ -21,6 +21,14 @@
     }
   ],
   "items": [
+    {
+      "city": "cde",
+      "source": "DGVS — Paraguai",
+      "scope": "Paraguai · Alto Paraná (abrangência nacional)",
+      "title": "Cómo protegerse ante las inundaciones: prevención y cuidados clave",
+      "url": "https://dgvs.mspbs.gov.py/como-protegerse-ante-las-inundaciones-prevencion-y-cuidados-clave/",
+      "published": "2026-12-09T16:04:11+00:00"
+    },
     {
       "city": "foz",
       "source": "Secretaria de Saúde do Paraná",
