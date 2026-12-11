@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-10T22:59:33+00:00",
+  "checked_at": "2026-12-11T15:19:10+00:00",
   "update_state": "ok",
   "description": "Publicações extraídas de fontes públicas oficiais. Não é alerta de emergência, não é vigilância em tempo real, não indica risco local automaticamente.",
   "sources": [
     {
       "source": "dgvs",
       "status": "checked",
-      "count": 6
+      "count": 5
     },
     {
       "source": "misiones",
       "status": "checked",
-      "count": 0
+      "count": 1
     },
     {
       "source": "parana",
@@ -21,6 +21,22 @@
     }
   ],
   "items": [
+    {
+      "city": "iguazu",
+      "source": "Salud Pública de Misiones",
+      "scope": "Misiones · Puerto Iguazú (abrangência provincial)",
+      "title": "La importancia de mantener al día el Calendario Nacional de Vacunación",
+      "url": "https://salud.misiones.gob.ar/la-importancia-de-mantener-al-dia-el-calendario-nacional-de-vacunacion/",
+      "published": "2026-12-11T15:07:52+00:00"
+    },
+    {
+      "city": "cde",
+      "source": "DGVS — Paraguai",
+      "scope": "Paraguai · Alto Paraná (abrangência nacional)",
+      "title": "Dengue: escenario epidemiológico continúa sin variaciones",
+      "url": "https://dgvs.mspbs.gov.py/dengue-escenario-epidemiologico-continua-sin-variaciones/",
+      "published": "2026-12-11T11:35:09+00:00"
+    },
     {
       "city": "cde",
       "source": "DGVS — Paraguai",
@@ -60,22 +76,6 @@
       "title": "Día Mundial del Sida 2026: Salud Pública ofrecerá atención médica, vacunación y testeo en Asunción",
       "url": "https://dgvs.mspbs.gov.py/dia-mundial-del-sida-2026-salud-publica-ofrecera-atencion-medica-vacunacion-y-testeo-en-asuncion/",
       "published": "2026-11-30T12:56:57+00:00"
-    },
-    {
-      "city": "cde",
-      "source": "DGVS — Paraguai",
-      "scope": "Paraguai · Alto Paraná (abrangência nacional)",
-      "title": "Tres días que marcaron huellas: la Muestra Nacional de Epidemiología convocó a más de 1.300 participantes",
-      "url": "https://dgvs.mspbs.gov.py/tres-dias-que-marcaron-huellas-la-muestra-nacional-de-epidemiologia-convoco-a-mas-de-1-300-participantes/",
-      "published": "2026-11-28T10:42:51+00:00"
-    },
-    {
-      "city": "cde",
-      "source": "DGVS — Paraguai",
-      "scope": "Paraguai · Alto Paraná (abrangência nacional)",
-      "title": "Mpox: Salud Pública intensifica vigilancia ante aumento de casos",
-      "url": "https://dgvs.mspbs.gov.py/salud-publica-intensifica-la-vigilancia-ante-el-aumento-de-casos-de-mpox/",
-      "published": "2026-11-27T16:00:59+00:00"
     }
   ]
 }
