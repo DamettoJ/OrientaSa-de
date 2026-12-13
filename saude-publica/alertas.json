@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-12T09:43:49+00:00",
-  "update_state": "partial",
+  "checked_at": "2026-12-13T04:36:50+00:00",
+  "update_state": "ok",
   "description": "Publicações extraídas de fontes públicas oficiais. Não é alerta de emergência, não é vigilância em tempo real, não indica risco local automaticamente.",
   "sources": [
     {
@@ -11,8 +11,8 @@
     },
     {
       "source": "misiones",
-      "status": "unavailable",
-      "message": "<urlopen error timed out>"
+      "status": "checked",
+      "count": 1
     },
     {
       "source": "parana",
