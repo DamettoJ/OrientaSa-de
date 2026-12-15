@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-14T14:24:20+00:00",
-  "update_state": "ok",
+  "checked_at": "2026-12-15T14:05:21+00:00",
+  "update_state": "partial",
   "description": "Publicações extraídas de fontes públicas oficiais. Não é alerta de emergência, não é vigilância em tempo real, não indica risco local automaticamente.",
   "sources": [
     {
@@ -11,8 +11,8 @@
     },
     {
       "source": "misiones",
-      "status": "checked",
-      "count": 1
+      "status": "unavailable",
+      "message": "<urlopen error timed out>"
     },
     {
       "source": "parana",
@@ -21,6 +21,14 @@
     }
   ],
   "items": [
+    {
+      "city": "foz",
+      "source": "Secretaria de Saúde do Paraná",
+      "scope": "Paraná · Foz do Iguaçu (abrangência estadual)",
+      "title": "Paraná reforça prevenção contra sarampo e febre amarela e alerta para cuidados antes de viajar",
+      "url": "https://www.saude.pr.gov.br/Noticia/Parana-reforca-prevencao-contra-sarampo-e-febre-amarela-e-alerta-para-cuidados-antes-de",
+      "published": "2026-12-14T15:18:34+00:00"
+    },
     {
       "city": "cde",
       "source": "DGVS — Paraguai",
@@ -52,14 +60,6 @@
       "title": "Cómo protegerse ante las inundaciones: prevención y cuidados clave",
       "url": "https://dgvs.mspbs.gov.py/como-protegerse-ante-las-inundaciones-prevencion-y-cuidados-clave/",
       "published": "2026-12-09T16:04:11+00:00"
-    },
-    {
-      "city": "foz",
-      "source": "Secretaria de Saúde do Paraná",
-      "scope": "Paraná · Foz do Iguaçu (abrangência estadual)",
-      "title": "Vacina em gestantes derruba em 53% internamentos de bebês por síndrome respiratória aguda no Paraná",
-      "url": "https://www.saude.pr.gov.br/Noticia/Vacina-em-gestantes-derruba-em-53-internamentos-de-bebes-por-sindrome-respiratoria-aguda-no",
-      "published": "2026-12-08T20:13:35+00:00"
     },
     {
       "city": "cde",
