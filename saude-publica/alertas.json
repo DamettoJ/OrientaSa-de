@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-16T08:40:17+00:00",
+  "checked_at": "2026-12-16T21:11:26+00:00",
   "update_state": "partial",
   "description": "Publicações extraídas de fontes públicas oficiais. Não é alerta de emergência, não é vigilância em tempo real, não indica risco local automaticamente.",
   "sources": [
@@ -21,6 +21,14 @@
     }
   ],
   "items": [
+    {
+      "city": "foz",
+      "source": "Secretaria de Saúde do Paraná",
+      "scope": "Paraná · Foz do Iguaçu (abrangência estadual)",
+      "title": "Saúde alerta para cuidados com a pele e consumo adequado de líquidos durante o verão",
+      "url": "https://www.saude.pr.gov.br/Noticia/Saude-alerta-para-cuidados-com-pele-e-consumo-adequado-de-liquidos-durante-o-verao",
+      "published": "2026-12-16T14:55:06+00:00"
+    },
     {
       "city": "cde",
       "source": "DGVS — Paraguai",
@@ -44,14 +52,6 @@
       "title": "Fim de ano: Saúde alerta para importância da prevenção de sinistros nas rodovias",
       "url": "https://www.saude.pr.gov.br/Noticia/Fim-de-ano-Saude-alerta-para-importancia-da-prevencao-de-sinistros-nas-rodovias",
       "published": "2026-12-15T14:58:39+00:00"
-    },
-    {
-      "city": "foz",
-      "source": "Secretaria de Saúde do Paraná",
-      "scope": "Paraná · Foz do Iguaçu (abrangência estadual)",
-      "title": "Paraná reforça prevenção contra sarampo e febre amarela e alerta para cuidados antes de viajar",
-      "url": "https://www.saude.pr.gov.br/Noticia/Parana-reforca-prevencao-contra-sarampo-e-febre-amarela-e-alerta-para-cuidados-antes-de",
-      "published": "2026-12-14T15:18:34+00:00"
     },
     {
       "city": "cde",
