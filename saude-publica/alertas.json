@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-15T14:05:21+00:00",
+  "checked_at": "2026-12-16T08:40:17+00:00",
   "update_state": "partial",
   "description": "Publicações extraídas de fontes públicas oficiais. Não é alerta de emergência, não é vigilância em tempo real, não indica risco local automaticamente.",
   "sources": [
     {
       "source": "dgvs",
       "status": "checked",
-      "count": 5
+      "count": 6
     },
     {
       "source": "misiones",
@@ -17,10 +17,34 @@
     {
       "source": "parana",
       "status": "checked",
-      "count": 1
+      "count": 3
     }
   ],
   "items": [
+    {
+      "city": "cde",
+      "source": "DGVS — Paraguai",
+      "scope": "Paraguai · Alto Paraná (abrangência nacional)",
+      "title": "Salud establece protocolo de control de infecciones en hospitales ante desastres naturales",
+      "url": "https://dgvs.mspbs.gov.py/salud-establece-protocolo-de-control-de-infecciones-en-hospitales-ante-desastres-naturales/",
+      "published": "2026-12-15T22:06:55+00:00"
+    },
+    {
+      "city": "foz",
+      "source": "Secretaria de Saúde do Paraná",
+      "scope": "Paraná · Foz do Iguaçu (abrangência estadual)",
+      "title": "Com influência do El Niño, Saúde alerta para prevenção e sintomas da leptospirose",
+      "url": "https://www.saude.pr.gov.br/Noticia/Com-influencia-do-El-Nino-Saude-alerta-para-prevencao-e-sintomas-da-leptospirose",
+      "published": "2026-12-15T16:35:49+00:00"
+    },
+    {
+      "city": "foz",
+      "source": "Secretaria de Saúde do Paraná",
+      "scope": "Paraná · Foz do Iguaçu (abrangência estadual)",
+      "title": "Fim de ano: Saúde alerta para importância da prevenção de sinistros nas rodovias",
+      "url": "https://www.saude.pr.gov.br/Noticia/Fim-de-ano-Saude-alerta-para-importancia-da-prevencao-de-sinistros-nas-rodovias",
+      "published": "2026-12-15T14:58:39+00:00"
+    },
     {
       "city": "foz",
       "source": "Secretaria de Saúde do Paraná",
