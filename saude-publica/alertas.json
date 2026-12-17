@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-16T21:11:26+00:00",
-  "update_state": "partial",
+  "checked_at": "2026-12-17T06:02:50+00:00",
+  "update_state": "ok",
   "description": "Publicações extraídas de fontes públicas oficiais. Não é alerta de emergência, não é vigilância em tempo real, não indica risco local automaticamente.",
   "sources": [
     {
       "source": "dgvs",
       "status": "checked",
-      "count": 6
+      "count": 7
     },
     {
       "source": "misiones",
-      "status": "unavailable",
-      "message": "<urlopen error timed out>"
+      "status": "checked",
+      "count": 3
     },
     {
       "source": "parana",
@@ -21,6 +21,14 @@
     }
   ],
   "items": [
+    {
+      "city": "cde",
+      "source": "DGVS — Paraguai",
+      "scope": "Paraguai · Alto Paraná (abrangência nacional)",
+      "title": "Técnicos de Vigilancia de la Salud fortalecen capacidades en análisis de datos epidemiológicos",
+      "url": "https://dgvs.mspbs.gov.py/tecnicos-de-vigilancia-de-la-salud-fortalecen-capacidades-en-analisis-de-datos-epidemiologicos/",
+      "published": "2026-12-16T22:14:54+00:00"
+    },
     {
       "city": "foz",
       "source": "Secretaria de Saúde do Paraná",
@@ -46,12 +54,28 @@
       "published": "2026-12-15T16:35:49+00:00"
     },
     {
+      "city": "iguazu",
+      "source": "Salud Pública de Misiones",
+      "scope": "Misiones · Puerto Iguazú (abrangência provincial)",
+      "title": "Recomendaciones para evitar la proliferación del Aedes aegypti",
+      "url": "https://salud.misiones.gob.ar/recomendaciones-para-evitar-la-proliferacion-del-aedes-aegypti-2/",
+      "published": "2026-12-15T15:05:29+00:00"
+    },
+    {
       "city": "foz",
       "source": "Secretaria de Saúde do Paraná",
       "scope": "Paraná · Foz do Iguaçu (abrangência estadual)",
       "title": "Fim de ano: Saúde alerta para importância da prevenção de sinistros nas rodovias",
       "url": "https://www.saude.pr.gov.br/Noticia/Fim-de-ano-Saude-alerta-para-importancia-da-prevencao-de-sinistros-nas-rodovias",
       "published": "2026-12-15T14:58:39+00:00"
+    },
+    {
+      "city": "iguazu",
+      "source": "Salud Pública de Misiones",
+      "scope": "Misiones · Puerto Iguazú (abrangência provincial)",
+      "title": "Se recomienda garantizar el consumo de agua segura y reforzar los cuidados de alimentación ante las inundaciones",
+      "url": "https://salud.misiones.gob.ar/se-recomienda-garantizar-el-consumo-de-agua-segura-y-reforzar-los-cuidados-de-alimentacion-ante-las-inundaciones/",
+      "published": "2026-12-14T14:29:48+00:00"
     },
     {
       "city": "cde",
