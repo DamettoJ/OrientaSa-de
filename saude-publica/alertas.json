@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-18T05:33:07+00:00",
+  "checked_at": "2026-12-18T12:56:47+00:00",
   "update_state": "ok",
   "description": "Publicações extraídas de fontes públicas oficiais. Não é alerta de emergência, não é vigilância em tempo real, não indica risco local automaticamente.",
   "sources": [
@@ -21,6 +21,22 @@
     }
   ],
   "items": [
+    {
+      "city": "cde",
+      "source": "DGVS — Paraguai",
+      "scope": "Paraguai · Alto Paraná (abrangência nacional)",
+      "title": "Dengue: pese a no registrar casos hace varios meses, Salud pide no bajar la guardia ante el fenómeno de El Niño",
+      "url": "https://dgvs.mspbs.gov.py/dengue-pese-a-no-registrar-casos-hace-varios-meses-salud-pide-no-bajar-la-guardia-ante-el-fenomeno-de-el-nino/",
+      "published": "2026-12-18T11:00:23+00:00"
+    },
+    {
+      "city": "cde",
+      "source": "DGVS — Paraguai",
+      "scope": "Paraguai · Alto Paraná (abrangência nacional)",
+      "title": "Vigilancia de la Salud fortalece detección temprana de brotes y amenazas sanitarias en refugios de Asunción",
+      "url": "https://dgvs.mspbs.gov.py/vigilancia-de-la-salud-fortalece-deteccion-temprana-de-brotes-y-amenazas-sanitarias-en-refugios-de-asuncion/",
+      "published": "2026-12-18T10:05:24+00:00"
+    },
     {
       "city": "iguazu",
       "source": "Salud Pública de Misiones",
@@ -92,22 +108,6 @@
       "title": "Cómo protegerse ante las inundaciones: prevención y cuidados clave",
       "url": "https://dgvs.mspbs.gov.py/como-protegerse-ante-las-inundaciones-prevencion-y-cuidados-clave/",
       "published": "2026-12-09T16:04:11+00:00"
-    },
-    {
-      "city": "cde",
-      "source": "DGVS — Paraguai",
-      "scope": "Paraguai · Alto Paraná (abrangência nacional)",
-      "title": "Circulación de virus respiratorios se mantiene activa",
-      "url": "https://dgvs.mspbs.gov.py/circulacion-de-virus-respiratorios-se-mantiene-activa/",
-      "published": "2026-12-04T13:36:37+00:00"
-    },
-    {
-      "city": "cde",
-      "source": "DGVS — Paraguai",
-      "scope": "Paraguai · Alto Paraná (abrangência nacional)",
-      "title": "Dengue: sin casos, con notificaciones en ascenso",
-      "url": "https://dgvs.mspbs.gov.py/dengue-sin-casos-con-notificaciones-en-ascenso/",
-      "published": "2026-12-04T12:07:09+00:00"
     }
   ]
 }
