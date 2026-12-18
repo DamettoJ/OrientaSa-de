@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-17T22:13:01+00:00",
-  "update_state": "partial",
+  "checked_at": "2026-12-18T05:33:07+00:00",
+  "update_state": "ok",
   "description": "Publicações extraídas de fontes públicas oficiais. Não é alerta de emergência, não é vigilância em tempo real, não indica risco local automaticamente.",
   "sources": [
     {
@@ -11,8 +11,8 @@
     },
     {
       "source": "misiones",
-      "status": "unavailable",
-      "message": "<urlopen error timed out>"
+      "status": "checked",
+      "count": 3
     },
     {
       "source": "parana",
@@ -21,6 +21,14 @@
     }
   ],
   "items": [
+    {
+      "city": "iguazu",
+      "source": "Salud Pública de Misiones",
+      "scope": "Misiones · Puerto Iguazú (abrangência provincial)",
+      "title": "Salud Pública recuerda la importancia de mantener una hidratación adecuada durante los días de calor",
+      "url": "https://salud.misiones.gob.ar/salud-publica-recuerda-la-importancia-de-mantener-una-hidratacion-adecuada-durante-los-dias-de-calor/",
+      "published": "2026-12-17T15:49:51+00:00"
+    },
     {
       "city": "cde",
       "source": "DGVS — Paraguai",
@@ -68,14 +76,6 @@
       "title": "Descienden hospitalizaciones por virus respiratorios",
       "url": "https://dgvs.mspbs.gov.py/descienden-hospitalizaciones-por-virus-respiratorios/",
       "published": "2026-12-11T16:40:48+00:00"
-    },
-    {
-      "city": "iguazu",
-      "source": "Salud Pública de Misiones",
-      "scope": "Misiones · Puerto Iguazú (abrangência provincial)",
-      "title": "La importancia de mantener al día el Calendario Nacional de Vacunación",
-      "url": "https://salud.misiones.gob.ar/la-importancia-de-mantener-al-dia-el-calendario-nacional-de-vacunacion/",
-      "published": "2026-12-11T15:07:52+00:00"
     },
     {
       "city": "cde",
