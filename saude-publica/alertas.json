@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-23T13:58:18+00:00",
+  "checked_at": "2026-12-23T23:10:08+00:00",
   "update_state": "ok",
   "description": "Publicações extraídas de fontes públicas oficiais. Não é alerta de emergência, não é vigilância em tempo real, não indica risco local automaticamente.",
   "sources": [
@@ -12,15 +12,31 @@
     {
       "source": "misiones",
       "status": "checked",
-      "count": 1
+      "count": 0
     },
     {
       "source": "parana",
       "status": "checked",
-      "count": 3
+      "count": 5
     }
   ],
   "items": [
+    {
+      "city": "foz",
+      "source": "Secretaria de Saúde do Paraná",
+      "scope": "Paraná · Foz do Iguaçu (abrangência estadual)",
+      "title": "Paraná alcança os melhores índices das coberturas vacinais da última década, com ritmo histórico de recuperação e consolidação em 2026",
+      "url": "https://www.saude.pr.gov.br/Noticia/Parana-alcanca-os-melhores-indices-das-coberturas-vacinais-da-ultima-decada-com-ritmo",
+      "published": "2026-12-23T18:20:05+00:00"
+    },
+    {
+      "city": "foz",
+      "source": "Secretaria de Saúde do Paraná",
+      "scope": "Paraná · Foz do Iguaçu (abrangência estadual)",
+      "title": "Paraná inova com painel interativo de vigilância genômica para monitorar Covid-19, Influenza e Dengue",
+      "url": "https://www.saude.pr.gov.br/Noticia/Parana-inova-com-painel-interativo-de-vigilancia-genomica-para-monitorar-Covid-19-Influenza",
+      "published": "2026-12-23T14:17:59+00:00"
+    },
     {
       "city": "foz",
       "source": "Secretaria de Saúde do Paraná",
@@ -76,14 +92,6 @@
       "title": "Vigilancia de la Salud fortalece detección temprana de brotes y amenazas sanitarias en refugios de Asunción",
       "url": "https://dgvs.mspbs.gov.py/vigilancia-de-la-salud-fortalece-deteccion-temprana-de-brotes-y-amenazas-sanitarias-en-refugios-de-asuncion/",
       "published": "2026-12-18T10:05:24+00:00"
-    },
-    {
-      "city": "iguazu",
-      "source": "Salud Pública de Misiones",
-      "scope": "Misiones · Puerto Iguazú (abrangência provincial)",
-      "title": "Salud Pública recuerda la importancia de mantener una hidratación adecuada durante los días de calor",
-      "url": "https://salud.misiones.gob.ar/salud-publica-recuerda-la-importancia-de-mantener-una-hidratacion-adecuada-durante-los-dias-de-calor/",
-      "published": "2026-12-17T15:49:51+00:00"
     },
     {
       "city": "cde",
