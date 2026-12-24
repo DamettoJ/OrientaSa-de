@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-24T06:18:17+00:00",
+  "checked_at": "2026-12-24T14:01:29+00:00",
   "update_state": "ok",
   "description": "Publicações extraídas de fontes públicas oficiais. Não é alerta de emergência, não é vigilância em tempo real, não indica risco local automaticamente.",
   "sources": [
     {
       "source": "dgvs",
       "status": "checked",
-      "count": 7
+      "count": 8
     },
     {
       "source": "misiones",
@@ -21,6 +21,22 @@
     }
   ],
   "items": [
+    {
+      "city": "cde",
+      "source": "DGVS — Paraguai",
+      "scope": "Paraguai · Alto Paraná (abrangência nacional)",
+      "title": "SARS-Cov-2 lidera las consultas y hospitalizaciones por cuadros respiratorios",
+      "url": "https://dgvs.mspbs.gov.py/sars-cov-2-lidera-las-consultas-y-hospitalizaciones-por-cuadros-respiratorios/",
+      "published": "2026-12-24T10:15:27+00:00"
+    },
+    {
+      "city": "cde",
+      "source": "DGVS — Paraguai",
+      "scope": "Paraguai · Alto Paraná (abrangência nacional)",
+      "title": "Dengue sin circulación viral: el escenario climático exige mantener la prevención",
+      "url": "https://dgvs.mspbs.gov.py/dengue-sin-circulacion-viral-el-escenario-climatico-exige-mantener-la-prevencion/",
+      "published": "2026-12-24T10:00:05+00:00"
+    },
     {
       "city": "foz",
       "source": "Secretaria de Saúde do Paraná",
@@ -44,6 +60,22 @@
       "title": "Paraná fortalece saúde pública com investimentos em estrutura, regionalização e atendimento",
       "url": "https://www.saude.pr.gov.br/Noticia/Parana-fortalece-saude-publica-com-investimentos-em-estrutura-regionalizacao-e-atendimento",
       "published": "2026-12-23T13:43:37+00:00"
+    },
+    {
+      "city": "cde",
+      "source": "DGVS — Paraguai",
+      "scope": "Paraguai · Alto Paraná (abrangência nacional)",
+      "title": "Inundaciones y leptospirosis: cómo prevenir el contagio",
+      "url": "https://dgvs.mspbs.gov.py/inundaciones-y-leptospirosis-como-prevenir-el-contagio/",
+      "published": "2026-12-23T11:18:24+00:00"
+    },
+    {
+      "city": "cde",
+      "source": "DGVS — Paraguai",
+      "scope": "Paraguai · Alto Paraná (abrangência nacional)",
+      "title": "Inundaciones: qué hacer ante picaduras o mordeduras de animales ponzoñosos",
+      "url": "https://dgvs.mspbs.gov.py/inundaciones-que-hacer-ante-picaduras-o-mordeduras-de-animales-ponzonosos/",
+      "published": "2026-12-23T11:01:45+00:00"
     },
     {
       "city": "foz",
@@ -92,30 +124,6 @@
       "title": "Vigilancia de la Salud fortalece detección temprana de brotes y amenazas sanitarias en refugios de Asunción",
       "url": "https://dgvs.mspbs.gov.py/vigilancia-de-la-salud-fortalece-deteccion-temprana-de-brotes-y-amenazas-sanitarias-en-refugios-de-asuncion/",
       "published": "2026-12-18T10:05:24+00:00"
-    },
-    {
-      "city": "cde",
-      "source": "DGVS — Paraguai",
-      "scope": "Paraguai · Alto Paraná (abrangência nacional)",
-      "title": "Técnicos de Vigilancia de la Salud fortalecen capacidades en análisis de datos epidemiológicos",
-      "url": "https://dgvs.mspbs.gov.py/tecnicos-de-vigilancia-de-la-salud-fortalecen-capacidades-en-analisis-de-datos-epidemiologicos/",
-      "published": "2026-12-16T22:14:54+00:00"
-    },
-    {
-      "city": "cde",
-      "source": "DGVS — Paraguai",
-      "scope": "Paraguai · Alto Paraná (abrangência nacional)",
-      "title": "Salud establece protocolo de control de infecciones en hospitales ante desastres naturales",
-      "url": "https://dgvs.mspbs.gov.py/salud-establece-protocolo-de-control-de-infecciones-en-hospitales-ante-desastres-naturales/",
-      "published": "2026-12-15T22:06:55+00:00"
-    },
-    {
-      "city": "cde",
-      "source": "DGVS — Paraguai",
-      "scope": "Paraguai · Alto Paraná (abrangência nacional)",
-      "title": "Descienden hospitalizaciones por virus respiratorios",
-      "url": "https://dgvs.mspbs.gov.py/descienden-hospitalizaciones-por-virus-respiratorios/",
-      "published": "2026-12-11T16:40:48+00:00"
     }
   ]
 }
