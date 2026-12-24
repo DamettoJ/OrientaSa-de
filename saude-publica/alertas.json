@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-24T14:01:29+00:00",
+  "checked_at": "2026-12-24T23:02:22+00:00",
   "update_state": "ok",
   "description": "Publicações extraídas de fontes públicas oficiais. Não é alerta de emergência, não é vigilância em tempo real, não indica risco local automaticamente.",
   "sources": [
@@ -89,6 +89,14 @@
       "city": "cde",
       "source": "DGVS — Paraguai",
       "scope": "Paraguai · Alto Paraná (abrangência nacional)",
+      "title": "Certificado electrónico internacional de vacunación si vas a viajar fuera del país",
+      "url": "https://dgvs.mspbs.gov.py/certificado-electronico-internacional-de-vacunacion-si-vas-a-viajar-fuera-del-pais/",
+      "published": "2026-12-21T14:06:31+00:00"
+    },
+    {
+      "city": "cde",
+      "source": "DGVS — Paraguai",
+      "scope": "Paraguai · Alto Paraná (abrangência nacional)",
       "title": "Culmina con éxito capacitación en análisis de datos epidemiológicos para técnicos de Vigilancia de la Salud",
       "url": "https://dgvs.mspbs.gov.py/culmina-con-exito-capacitacion-en-analisis-de-datos-epidemiologicos-para-tecnicos-de-vigilancia-de-la-salud/",
       "published": "2026-12-18T19:15:04+00:00"
@@ -116,14 +124,6 @@
       "title": "Dengue: pese a no registrar casos hace varios meses, Salud pide no bajar la guardia ante el fenómeno de El Niño",
       "url": "https://dgvs.mspbs.gov.py/dengue-pese-a-no-registrar-casos-hace-varios-meses-salud-pide-no-bajar-la-guardia-ante-el-fenomeno-de-el-nino/",
       "published": "2026-12-18T11:00:23+00:00"
-    },
-    {
-      "city": "cde",
-      "source": "DGVS — Paraguai",
-      "scope": "Paraguai · Alto Paraná (abrangência nacional)",
-      "title": "Vigilancia de la Salud fortalece detección temprana de brotes y amenazas sanitarias en refugios de Asunción",
-      "url": "https://dgvs.mspbs.gov.py/vigilancia-de-la-salud-fortalece-deteccion-temprana-de-brotes-y-amenazas-sanitarias-en-refugios-de-asuncion/",
-      "published": "2026-12-18T10:05:24+00:00"
     }
   ]
 }
