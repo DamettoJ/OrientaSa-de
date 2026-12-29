@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-29T07:19:43+00:00",
+  "checked_at": "2026-12-29T20:05:33+00:00",
   "update_state": "ok",
   "description": "Publicações extraídas de fontes públicas oficiais. Não é alerta de emergência, não é vigilância em tempo real, não indica risco local automaticamente.",
   "sources": [
@@ -12,7 +12,7 @@
     {
       "source": "misiones",
       "status": "checked",
-      "count": 0
+      "count": 1
     },
     {
       "source": "parana",
@@ -21,6 +21,14 @@
     }
   ],
   "items": [
+    {
+      "city": "iguazu",
+      "source": "Salud Pública de Misiones",
+      "scope": "Misiones · Puerto Iguazú (abrangência provincial)",
+      "title": "Salud Pública realizará la entrega de certificados del curso de Salud y Cooperativismo",
+      "url": "https://salud.misiones.gob.ar/salud-publica-realizara-la-entrega-de-certificados-del-curso-de-salud-y-cooperativismo/",
+      "published": "2026-12-29T14:45:21+00:00"
+    },
     {
       "city": "cde",
       "source": "DGVS — Paraguai",
