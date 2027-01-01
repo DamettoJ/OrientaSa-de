@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-31T19:56:59+00:00",
+  "checked_at": "2027-01-01T07:08:42+00:00",
   "update_state": "ok",
   "description": "Publicações extraídas de fontes públicas oficiais. Não é alerta de emergência, não é vigilância em tempo real, não indica risco local automaticamente.",
   "sources": [
@@ -21,6 +21,22 @@
     }
   ],
   "items": [
+    {
+      "city": "cde",
+      "source": "DGVS — Paraguai",
+      "scope": "Paraguai · Alto Paraná (abrangência nacional)",
+      "title": "Virus respiratorios: la mayoría de los hospitalizados son mayores de 60 años",
+      "url": "https://dgvs.mspbs.gov.py/43329-2/",
+      "published": "2026-12-31T20:34:18+00:00"
+    },
+    {
+      "city": "cde",
+      "source": "DGVS — Paraguai",
+      "scope": "Paraguai · Alto Paraná (abrangência nacional)",
+      "title": "Dengue sin circulación viral: el escenario climático exige mantener la prevención",
+      "url": "https://dgvs.mspbs.gov.py/dengue-sin-circulacion-viral-el-escenario-climatico-exige-mantener-la-prevencion-2/",
+      "published": "2026-12-31T20:25:30+00:00"
+    },
     {
       "city": "iguazu",
       "source": "Salud Pública de Misiones",
@@ -116,22 +132,6 @@
       "title": "El Niño acende alerta para dengue no Paraná com previsão de chuvas acima da média",
       "url": "https://www.saude.pr.gov.br/Noticia/El-Nino-acende-alerta-para-dengue-no-Parana-com-previsao-de-chuvas-acima-da-media",
       "published": "2026-12-18T15:48:44+00:00"
-    },
-    {
-      "city": "cde",
-      "source": "DGVS — Paraguai",
-      "scope": "Paraguai · Alto Paraná (abrangência nacional)",
-      "title": "Virus respiratorios: la mayoría de los hospitalizados son adultos mayores",
-      "url": "https://dgvs.mspbs.gov.py/virus-respiratorios-la-mayoria-de-los-hospitalizados-son-adultos-mayores/",
-      "published": "2026-12-18T14:41:32+00:00"
-    },
-    {
-      "city": "cde",
-      "source": "DGVS — Paraguai",
-      "scope": "Paraguai · Alto Paraná (abrangência nacional)",
-      "title": "Dengue: pese a no registrar casos hace varios meses, Salud pide no bajar la guardia ante el fenómeno de El Niño",
-      "url": "https://dgvs.mspbs.gov.py/dengue-pese-a-no-registrar-casos-hace-varios-meses-salud-pide-no-bajar-la-guardia-ante-el-fenomeno-de-el-nino/",
-      "published": "2026-12-18T11:00:23+00:00"
     }
   ]
 }
